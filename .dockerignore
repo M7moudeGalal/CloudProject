@@ -1,0 +1,77 @@
+# ===========================
+# Virtual environments
+# ===========================
+.venv
+venv
+
+# ===========================
+# Node.js / Frontend
+# ===========================
+node_modules
+dist
+src
+public
+index.html
+package.json
+package-lock.json
+vite.config.ts
+tailwind.config.js
+postcss.config.js
+eslint.config.js
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+*.tsx
+*.ts
+
+# ===========================
+# Python cache
+# ===========================
+__pycache__
+*.pyc
+*.pyo
+
+# ===========================
+# Git
+# ===========================
+.git
+.gitignore
+
+# ===========================
+# Environment / IDE
+# ===========================
+.env
+.bolt
+.vscode
+.idea
+*.code-workspace
+
+# ===========================
+# ML data files (CSVs) — NOT feature_names.txt
+# ===========================
+ml/data/*.csv
+ml/notebooks
+ml/src
+
+# ===========================
+# Training datasets at project root
+# ===========================
+*.csv
+
+# ===========================
+# Documentation / Misc
+# ===========================
+*.md
+LICENSE
+
+# ===========================
+# Test files
+# ===========================
+test_predict.py
+
+# ===========================
+# Backend pycache
+# ===========================
+backend/__pycache__
+backend/app/__pycache__
+backend/app/**/__pycache__
